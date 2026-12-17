@@ -15,6 +15,11 @@
       "id": "ar_poems",
       "title": "شعر وحروف للأطفال",
       "count": 70
+    },
+    {
+      "id": "ar_stories",
+      "title": "قصص وحكايات أطفال",
+      "count": 27
     }
   ],
   "tracks": [
@@ -1057,6 +1062,222 @@
       "audio": "ar_poems/ar_poems_0153.mp3",
       "text": "ar_poems/ar_poems_0153.txt",
       "size_kb": 491
+    },
+    {
+      "id": "ar_stories_0165",
+      "title": "الزارفة التي لاتحب النوم _ arabic stories _ قصص اطفال قبل النوم _(MP3_128K) Music",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0165.mp3",
+      "text": "ar_stories/ar_stories_0165.txt",
+      "size_kb": 6151
+    },
+    {
+      "id": "ar_stories_0166",
+      "title": "القط ذو الحذاء - قصص اطفال - قصة قبل النوم للأطفال - Arabian Fairy Tales",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0166.mp3",
+      "text": "ar_stories/ar_stories_0166.txt",
+      "size_kb": 11026
+    },
+    {
+      "id": "ar_stories_0167",
+      "title": "قصص اطفال  النحلة والدب وناكر الجميل  حواديت ماما نونا",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0167.mp3",
+      "text": "ar_stories/ar_stories_0167.txt",
+      "size_kb": 10546
+    },
+    {
+      "id": "ar_stories_0168",
+      "title": "قصص صوتية للأطفال   ريما وزعبل   قصة وإلقاء  هبة النحال",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0168.mp3",
+      "text": "ar_stories/ar_stories_0168.txt",
+      "size_kb": 2772
+    },
+    {
+      "id": "ar_stories_0164",
+      "title": "الثعلب الماكر قصص اطفال  حكايات عربية Arabian Fairy tales (192  kbps)(abdwap2.com)",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0164.mp3",
+      "text": "ar_stories/ar_stories_0164.txt",
+      "size_kb": 7155
+    },
+    {
+      "id": "ar_stories_0169",
+      "title": "‫الحروف تخرج من البيت",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0169.mp3",
+      "text": "ar_stories/ar_stories_0169.txt",
+      "size_kb": 11248
+    },
+    {
+      "id": "ar_stories_0170",
+      "title": "‫حكايات  سندباد فى جزيرة الجياد ، د  نبيل فاروق‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0170.mp3",
+      "text": "ar_stories/ar_stories_0170.txt",
+      "size_kb": 8449
+    },
+    {
+      "id": "ar_stories_0171",
+      "title": "‫حكايات  سندباد والحوت القاتل  ، د  نبيل فاروق‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0171.mp3",
+      "text": "ar_stories/ar_stories_0171.txt",
+      "size_kb": 10758
+    },
+    {
+      "id": "ar_stories_0172",
+      "title": "‫حكايات  سندباد والرحلة الثامنة  ، د  نبيل فاروق‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0172.mp3",
+      "text": "ar_stories/ar_stories_0172.txt",
+      "size_kb": 6644
+    },
+    {
+      "id": "ar_stories_0156",
+      "title": "قصة الكلب والحمامة - حواديت للاطفال قبل النوم - قصص وحكايات - قصص اطفال",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0156.mp3",
+      "text": "ar_stories/ar_stories_0156.txt",
+      "size_kb": 2043
+    },
+    {
+      "id": "ar_stories_0173",
+      "title": "‫حكايات  سندباد وصخور الموت ، د  نبيل فاروق‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0173.mp3",
+      "text": "ar_stories/ar_stories_0173.txt",
+      "size_kb": 7664
+    },
+    {
+      "id": "ar_stories_0174",
+      "title": "‫حكايات سندباد والقراصنة ، د  نبيل فاروق‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0174.mp3",
+      "text": "ar_stories/ar_stories_0174.txt",
+      "size_kb": 8899
+    },
+    {
+      "id": "ar_stories_0175",
+      "title": "‫حكايات سندباد وعرائس البحر ، د  نبيل فاروق‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0175.mp3",
+      "text": "ar_stories/ar_stories_0175.txt",
+      "size_kb": 9195
+    },
+    {
+      "id": "ar_stories_0176",
+      "title": "‫سر العلبة الذهبية ج1",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0176.mp3",
+      "text": "ar_stories/ar_stories_0176.txt",
+      "size_kb": 5943
+    },
+    {
+      "id": "ar_stories_0177",
+      "title": "‫سر العلبة الذهبية ج2",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0177.mp3",
+      "text": "ar_stories/ar_stories_0177.txt",
+      "size_kb": 10260
+    },
+    {
+      "id": "ar_stories_0178",
+      "title": "‫قصة الاسد الملك ‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0178.mp3",
+      "text": "ar_stories/ar_stories_0178.txt",
+      "size_kb": 8106
+    },
+    {
+      "id": "ar_stories_0179",
+      "title": "‫قصة بياض الثلج وحمرة الورد ‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0179.mp3",
+      "text": "ar_stories/ar_stories_0179.txt",
+      "size_kb": 11031
+    },
+    {
+      "id": "ar_stories_0180",
+      "title": "‫قصة غزالة الوادى ‬",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0180.mp3",
+      "text": "ar_stories/ar_stories_0180.txt",
+      "size_kb": 9175
+    },
+    {
+      "id": "ar_stories_0162",
+      "title": "هيا نتصدق _ قصص عربية _ قصص اطفال جديدة 2019 _ قصص اطفال قبل النوم _ قصص عربيه",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0162.mp3",
+      "text": "ar_stories/ar_stories_0162.txt",
+      "size_kb": 1177
+    },
+    {
+      "id": "ar_stories_0154",
+      "title": "افلام كرتون - كرتون اسلامي يعلم الاطفال الاداب العامه - كرتون اسلامي بدون موسيقى",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0154.mp3",
+      "text": "ar_stories/ar_stories_0154.txt",
+      "size_kb": 4162
+    },
+    {
+      "id": "ar_stories_0160",
+      "title": "قصة للاطفال عن الصوم - حواديت للاطفال قبل النوم - قصص وحكايات - قصص اطفال",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0160.mp3",
+      "text": "ar_stories/ar_stories_0160.txt",
+      "size_kb": 4839
+    },
+    {
+      "id": "ar_stories_0159",
+      "title": "قصة للاطفال عن الصدق - الصدق قصة - حواديت للاطفال قبل النوم - قصص وحكايات - قصص اطفال",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0159.mp3",
+      "text": "ar_stories/ar_stories_0159.txt",
+      "size_kb": 5567
+    },
+    {
+      "id": "ar_stories_0161",
+      "title": "قصه عن الامانه جميلة جدا للاطفال - كرتون إسلامي للأطفال بدون ايقاع - افلام كرتون",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0161.mp3",
+      "text": "ar_stories/ar_stories_0161.txt",
+      "size_kb": 5852
+    },
+    {
+      "id": "ar_stories_0155",
+      "title": "بر الوالدين للأطفال - قصة للاطفال عن بر الوالدين - فيديو رائع عن بر الوالدين مع قصة مؤثرة جدا",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0155.mp3",
+      "text": "ar_stories/ar_stories_0155.txt",
+      "size_kb": 6815
+    },
+    {
+      "id": "ar_stories_0157",
+      "title": "قصة عن الغيبه - قصص هادفة للاطفال - كرتون اطفال هادف",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0157.mp3",
+      "text": "ar_stories/ar_stories_0157.txt",
+      "size_kb": 5480
+    },
+    {
+      "id": "ar_stories_0163",
+      "title": "ويل للمطففين - قصة عن الغش رائعة - قصص اطفال قبل النوم بدون موسيقى",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0163.mp3",
+      "text": "ar_stories/ar_stories_0163.txt",
+      "size_kb": 6232
+    },
+    {
+      "id": "ar_stories_0158",
+      "title": "قصة قبل النوم - قصة عن الاسراف والتبذير - رسوم متحركة بالعربي قصص اطفال بدون موسيقى",
+      "genre": "ar_stories",
+      "audio": "ar_stories/ar_stories_0158.mp3",
+      "text": "ar_stories/ar_stories_0158.txt",
+      "size_kb": 6747
     }
   ]
 }
