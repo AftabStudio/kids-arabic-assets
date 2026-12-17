@@ -10,6 +10,11 @@
       "id": "ar_songs",
       "title": "أغاني أطفال",
       "count": 22
+    },
+    {
+      "id": "ar_poems",
+      "title": "شعر وحروف للأطفال",
+      "count": 70
     }
   ],
   "tracks": [
@@ -492,6 +497,566 @@
       "audio": "ar_songs/ar_songs_0083.mp3",
       "text": "ar_songs/ar_songs_0083.txt",
       "size_kb": 223
+    },
+    {
+      "id": "ar_poems_0084",
+      "title": "001.SurahFatiha2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0084.mp3",
+      "text": "ar_poems/ar_poems_0084.txt",
+      "size_kb": 637
+    },
+    {
+      "id": "ar_poems_0087",
+      "title": "032.SurahSajdah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0087.mp3",
+      "text": "ar_poems/ar_poems_0087.txt",
+      "size_kb": 5463
+    },
+    {
+      "id": "ar_poems_0085",
+      "title": "015.SurahHijr2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0085.mp3",
+      "text": "ar_poems/ar_poems_0085.txt",
+      "size_kb": 10270
+    },
+    {
+      "id": "ar_poems_0090",
+      "title": "044.SurahDukhan2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0090.mp3",
+      "text": "ar_poems/ar_poems_0090.txt",
+      "size_kb": 6934
+    },
+    {
+      "id": "ar_poems_0095",
+      "title": "049.SurahHujarat2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0095.mp3",
+      "text": "ar_poems/ar_poems_0095.txt",
+      "size_kb": 6903
+    },
+    {
+      "id": "ar_poems_0092",
+      "title": "046.SurahAhqaf2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0092.mp3",
+      "text": "ar_poems/ar_poems_0092.txt",
+      "size_kb": 9578
+    },
+    {
+      "id": "ar_poems_0088",
+      "title": "035.SurahFatir2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0088.mp3",
+      "text": "ar_poems/ar_poems_0088.txt",
+      "size_kb": 9488
+    },
+    {
+      "id": "ar_poems_0089",
+      "title": "036.SurahYaseen2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0089.mp3",
+      "text": "ar_poems/ar_poems_0089.txt",
+      "size_kb": 9926
+    },
+    {
+      "id": "ar_poems_0093",
+      "title": "047.SurahMuhammad2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0093.mp3",
+      "text": "ar_poems/ar_poems_0093.txt",
+      "size_kb": 8463
+    },
+    {
+      "id": "ar_poems_0091",
+      "title": "045.SurahJaathiyah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0091.mp3",
+      "text": "ar_poems/ar_poems_0091.txt",
+      "size_kb": 8662
+    },
+    {
+      "id": "ar_poems_0094",
+      "title": "048.SurahFath2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0094.mp3",
+      "text": "ar_poems/ar_poems_0094.txt",
+      "size_kb": 7203
+    },
+    {
+      "id": "ar_poems_0086",
+      "title": "031.SurahLuqman2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0086.mp3",
+      "text": "ar_poems/ar_poems_0086.txt",
+      "size_kb": 8544
+    },
+    {
+      "id": "ar_poems_0096",
+      "title": "050.SurahQaf2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0096.mp3",
+      "text": "ar_poems/ar_poems_0096.txt",
+      "size_kb": 6782
+    },
+    {
+      "id": "ar_poems_0099",
+      "title": "053.SurahNajm2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0099.mp3",
+      "text": "ar_poems/ar_poems_0099.txt",
+      "size_kb": 5035
+    },
+    {
+      "id": "ar_poems_0101",
+      "title": "055.SurahRahman2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0101.mp3",
+      "text": "ar_poems/ar_poems_0101.txt",
+      "size_kb": 7931
+    },
+    {
+      "id": "ar_poems_0097",
+      "title": "051.SurahDhaariyat2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0097.mp3",
+      "text": "ar_poems/ar_poems_0097.txt",
+      "size_kb": 6488
+    },
+    {
+      "id": "ar_poems_0100",
+      "title": "054.SurahQamar2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0100.mp3",
+      "text": "ar_poems/ar_poems_0100.txt",
+      "size_kb": 5295
+    },
+    {
+      "id": "ar_poems_0098",
+      "title": "052.SurahToor2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0098.mp3",
+      "text": "ar_poems/ar_poems_0098.txt",
+      "size_kb": 5100
+    },
+    {
+      "id": "ar_poems_0102",
+      "title": "056.SurahWaaqiah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0102.mp3",
+      "text": "ar_poems/ar_poems_0102.txt",
+      "size_kb": 7310
+    },
+    {
+      "id": "ar_poems_0103",
+      "title": "057.SurahHadeed2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0103.mp3",
+      "text": "ar_poems/ar_poems_0103.txt",
+      "size_kb": 10091
+    },
+    {
+      "id": "ar_poems_0104",
+      "title": "058.SurahMujaadalah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0104.mp3",
+      "text": "ar_poems/ar_poems_0104.txt",
+      "size_kb": 7473
+    },
+    {
+      "id": "ar_poems_0107",
+      "title": "061.SurahSaff2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0107.mp3",
+      "text": "ar_poems/ar_poems_0107.txt",
+      "size_kb": 3186
+    },
+    {
+      "id": "ar_poems_0106",
+      "title": "060.SurahMumtahanah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0106.mp3",
+      "text": "ar_poems/ar_poems_0106.txt",
+      "size_kb": 5927
+    },
+    {
+      "id": "ar_poems_0108",
+      "title": "062.SurahJumuah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0108.mp3",
+      "text": "ar_poems/ar_poems_0108.txt",
+      "size_kb": 2233
+    },
+    {
+      "id": "ar_poems_0109",
+      "title": "063.SurahMunaafiqoon2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0109.mp3",
+      "text": "ar_poems/ar_poems_0109.txt",
+      "size_kb": 2439
+    },
+    {
+      "id": "ar_poems_0110",
+      "title": "064.SurahTabaghun2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0110.mp3",
+      "text": "ar_poems/ar_poems_0110.txt",
+      "size_kb": 4316
+    },
+    {
+      "id": "ar_poems_0111",
+      "title": "065.SurahTalaaq2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0111.mp3",
+      "text": "ar_poems/ar_poems_0111.txt",
+      "size_kb": 4420
+    },
+    {
+      "id": "ar_poems_0112",
+      "title": "066.SurahTahreem2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0112.mp3",
+      "text": "ar_poems/ar_poems_0112.txt",
+      "size_kb": 3855
+    },
+    {
+      "id": "ar_poems_0113",
+      "title": "067.SurahMulk2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0113.mp3",
+      "text": "ar_poems/ar_poems_0113.txt",
+      "size_kb": 5367
+    },
+    {
+      "id": "ar_poems_0114",
+      "title": "068.SurahQalam2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0114.mp3",
+      "text": "ar_poems/ar_poems_0114.txt",
+      "size_kb": 4579
+    },
+    {
+      "id": "ar_poems_0115",
+      "title": "069.SurahHaqqah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0115.mp3",
+      "text": "ar_poems/ar_poems_0115.txt",
+      "size_kb": 4097
+    },
+    {
+      "id": "ar_poems_0116",
+      "title": "070.SurahMaarij2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0116.mp3",
+      "text": "ar_poems/ar_poems_0116.txt",
+      "size_kb": 3701
+    },
+    {
+      "id": "ar_poems_0105",
+      "title": "059.SurahHashr2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0105.mp3",
+      "text": "ar_poems/ar_poems_0105.txt",
+      "size_kb": 6931
+    },
+    {
+      "id": "ar_poems_0117",
+      "title": "071.SurahNooh2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0117.mp3",
+      "text": "ar_poems/ar_poems_0117.txt",
+      "size_kb": 3224
+    },
+    {
+      "id": "ar_poems_0118",
+      "title": "072.SurahJinn2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0118.mp3",
+      "text": "ar_poems/ar_poems_0118.txt",
+      "size_kb": 4970
+    },
+    {
+      "id": "ar_poems_0119",
+      "title": "073.SurahMuzzamil2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0119.mp3",
+      "text": "ar_poems/ar_poems_0119.txt",
+      "size_kb": 3236
+    },
+    {
+      "id": "ar_poems_0120",
+      "title": "074.SurahMuddathir2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0120.mp3",
+      "text": "ar_poems/ar_poems_0120.txt",
+      "size_kb": 3926
+    },
+    {
+      "id": "ar_poems_0121",
+      "title": "075.SurahQiyamah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0121.mp3",
+      "text": "ar_poems/ar_poems_0121.txt",
+      "size_kb": 2563
+    },
+    {
+      "id": "ar_poems_0122",
+      "title": "076.SurahInsaan2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0122.mp3",
+      "text": "ar_poems/ar_poems_0122.txt",
+      "size_kb": 4190
+    },
+    {
+      "id": "ar_poems_0125",
+      "title": "079.SurahNaaziaat2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0125.mp3",
+      "text": "ar_poems/ar_poems_0125.txt",
+      "size_kb": 3158
+    },
+    {
+      "id": "ar_poems_0124",
+      "title": "078.SurahNaba2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0124.mp3",
+      "text": "ar_poems/ar_poems_0124.txt",
+      "size_kb": 3806
+    },
+    {
+      "id": "ar_poems_0123",
+      "title": "077.SurahMursalat2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0123.mp3",
+      "text": "ar_poems/ar_poems_0123.txt",
+      "size_kb": 4287
+    },
+    {
+      "id": "ar_poems_0127",
+      "title": "081",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0127.mp3",
+      "text": "ar_poems/ar_poems_0127.txt",
+      "size_kb": 1915
+    },
+    {
+      "id": "ar_poems_0129",
+      "title": "083.SurahMuttafifeen2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0129.mp3",
+      "text": "ar_poems/ar_poems_0129.txt",
+      "size_kb": 2727
+    },
+    {
+      "id": "ar_poems_0128",
+      "title": "082.SurahInfitar2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0128.mp3",
+      "text": "ar_poems/ar_poems_0128.txt",
+      "size_kb": 1316
+    },
+    {
+      "id": "ar_poems_0130",
+      "title": "084.SurahInshiqaaq2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0130.mp3",
+      "text": "ar_poems/ar_poems_0130.txt",
+      "size_kb": 1686
+    },
+    {
+      "id": "ar_poems_0126",
+      "title": "080.SurahAbasa2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0126.mp3",
+      "text": "ar_poems/ar_poems_0126.txt",
+      "size_kb": 2594
+    },
+    {
+      "id": "ar_poems_0133",
+      "title": "087.SurahAalaa2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0133.mp3",
+      "text": "ar_poems/ar_poems_0133.txt",
+      "size_kb": 1144
+    },
+    {
+      "id": "ar_poems_0134",
+      "title": "088.SurahGhashiya2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0134.mp3",
+      "text": "ar_poems/ar_poems_0134.txt",
+      "size_kb": 1526
+    },
+    {
+      "id": "ar_poems_0132",
+      "title": "086.SurahTaariq2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0132.mp3",
+      "text": "ar_poems/ar_poems_0132.txt",
+      "size_kb": 1037
+    },
+    {
+      "id": "ar_poems_0136",
+      "title": "090.SurahBalad2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0136.mp3",
+      "text": "ar_poems/ar_poems_0136.txt",
+      "size_kb": 1394
+    },
+    {
+      "id": "ar_poems_0131",
+      "title": "085.SurahBurooj2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0131.mp3",
+      "text": "ar_poems/ar_poems_0131.txt",
+      "size_kb": 1833
+    },
+    {
+      "id": "ar_poems_0137",
+      "title": "091.SurahShams2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0137.mp3",
+      "text": "ar_poems/ar_poems_0137.txt",
+      "size_kb": 1063
+    },
+    {
+      "id": "ar_poems_0138",
+      "title": "092.SurahLayl2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0138.mp3",
+      "text": "ar_poems/ar_poems_0138.txt",
+      "size_kb": 1378
+    },
+    {
+      "id": "ar_poems_0135",
+      "title": "089",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0135.mp3",
+      "text": "ar_poems/ar_poems_0135.txt",
+      "size_kb": 2417
+    },
+    {
+      "id": "ar_poems_0139",
+      "title": "093.SurahDhuha2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0139.mp3",
+      "text": "ar_poems/ar_poems_0139.txt",
+      "size_kb": 786
+    },
+    {
+      "id": "ar_poems_0140",
+      "title": "094.SurahSharh2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0140.mp3",
+      "text": "ar_poems/ar_poems_0140.txt",
+      "size_kb": 471
+    },
+    {
+      "id": "ar_poems_0141",
+      "title": "095.SurahTeen2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0141.mp3",
+      "text": "ar_poems/ar_poems_0141.txt",
+      "size_kb": 680
+    },
+    {
+      "id": "ar_poems_0145",
+      "title": "099.SurahZilzal2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0145.mp3",
+      "text": "ar_poems/ar_poems_0145.txt",
+      "size_kb": 607
+    },
+    {
+      "id": "ar_poems_0146",
+      "title": "100.SurahAadiyat2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0146.mp3",
+      "text": "ar_poems/ar_poems_0146.txt",
+      "size_kb": 684
+    },
+    {
+      "id": "ar_poems_0147",
+      "title": "101.SurahQaariah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0147.mp3",
+      "text": "ar_poems/ar_poems_0147.txt",
+      "size_kb": 613
+    },
+    {
+      "id": "ar_poems_0144",
+      "title": "098.SurahBayinah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0144.mp3",
+      "text": "ar_poems/ar_poems_0144.txt",
+      "size_kb": 1737
+    },
+    {
+      "id": "ar_poems_0143",
+      "title": "097.SurahQadr2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0143.mp3",
+      "text": "ar_poems/ar_poems_0143.txt",
+      "size_kb": 521
+    },
+    {
+      "id": "ar_poems_0142",
+      "title": "096.SurahAlaq2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0142.mp3",
+      "text": "ar_poems/ar_poems_0142.txt",
+      "size_kb": 1262
+    },
+    {
+      "id": "ar_poems_0149",
+      "title": "103.SurahAsr2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0149.mp3",
+      "text": "ar_poems/ar_poems_0149.txt",
+      "size_kb": 285
+    },
+    {
+      "id": "ar_poems_0148",
+      "title": "102.SurahTakaathur2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0148.mp3",
+      "text": "ar_poems/ar_poems_0148.txt",
+      "size_kb": 580
+    },
+    {
+      "id": "ar_poems_0150",
+      "title": "104.SurahHumazah2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0150.mp3",
+      "text": "ar_poems/ar_poems_0150.txt",
+      "size_kb": 572
+    },
+    {
+      "id": "ar_poems_0151",
+      "title": "105.SurahFeel2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0151.mp3",
+      "text": "ar_poems/ar_poems_0151.txt",
+      "size_kb": 430
+    },
+    {
+      "id": "ar_poems_0152",
+      "title": "106.SurahQuraish2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0152.mp3",
+      "text": "ar_poems/ar_poems_0152.txt",
+      "size_kb": 388
+    },
+    {
+      "id": "ar_poems_0153",
+      "title": "107.SurahMaaoon2",
+      "genre": "ar_poems",
+      "audio": "ar_poems/ar_poems_0153.mp3",
+      "text": "ar_poems/ar_poems_0153.txt",
+      "size_kb": 491
     }
   ]
 }
