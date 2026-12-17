@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "genres": [
+    {
+      "id": "ar_nasheed",
+      "title": "أناشيد أطفال",
+      "count": 38
+    }
+  ],
+  "tracks": [
+    {
+      "id": "ar_nasheed_0002",
+      "title": "0010_اولاد رسول الله",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0002.mp3",
+      "text": "ar_nasheed/ar_nasheed_0002.txt",
+      "size_kb": 3220
+    },
+    {
+      "id": "ar_nasheed_0009",
+      "title": "006_جئناكم لنعلّم",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0009.mp3",
+      "text": "ar_nasheed/ar_nasheed_0009.txt",
+      "size_kb": 2153
+    },
+    {
+      "id": "ar_nasheed_0006",
+      "title": "003_الألعاب الريضة",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0006.mp3",
+      "text": "ar_nasheed/ar_nasheed_0006.txt",
+      "size_kb": 2474
+    },
+    {
+      "id": "ar_nasheed_0003",
+      "title": "0011_ الألعاب المدرسية",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0003.mp3",
+      "text": "ar_nasheed/ar_nasheed_0003.txt",
+      "size_kb": 3232
+    },
+    {
+      "id": "ar_nasheed_0007",
+      "title": "004_طار العصفور",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0007.mp3",
+      "text": "ar_nasheed/ar_nasheed_0007.txt",
+      "size_kb": 1999
+    },
+    {
+      "id": "ar_nasheed_0012",
+      "title": "009_الشهور الهجرية",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0012.mp3",
+      "text": "ar_nasheed/ar_nasheed_0012.txt",
+      "size_kb": 1899
+    },
+    {
+      "id": "ar_nasheed_0008",
+      "title": "005_حكاية",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0008.mp3",
+      "text": "ar_nasheed/ar_nasheed_0008.txt",
+      "size_kb": 2233
+    },
+    {
+      "id": "ar_nasheed_0011",
+      "title": "008_النعامة",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0011.mp3",
+      "text": "ar_nasheed/ar_nasheed_0011.txt",
+      "size_kb": 4157
+    },
+    {
+      "id": "ar_nasheed_0010",
+      "title": "007_درس",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0010.mp3",
+      "text": "ar_nasheed/ar_nasheed_0010.txt",
+      "size_kb": 3595
+    },
+    {
+      "id": "ar_nasheed_0004",
+      "title": "001_عام الفيل",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0004.mp3",
+      "text": "ar_nasheed/ar_nasheed_0004.txt",
+      "size_kb": 4508
+    },
+    {
+      "id": "ar_nasheed_0001",
+      "title": "أصدق المحبين",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0001.mp3",
+      "text": "ar_nasheed/ar_nasheed_0001.txt",
+      "size_kb": 3724
+    },
+    {
+      "id": "ar_nasheed_0005",
+      "title": "002_هنُّوها",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0005.mp3",
+      "text": "ar_nasheed/ar_nasheed_0005.txt",
+      "size_kb": 2978
+    },
+    {
+      "id": "ar_nasheed_0013",
+      "title": "1 الاحرف الابجدية",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0013.mp3",
+      "text": "ar_nasheed/ar_nasheed_0013.txt",
+      "size_kb": 2079
+    },
+    {
+      "id": "ar_nasheed_0016",
+      "title": "4 اداب",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0016.mp3",
+      "text": "ar_nasheed/ar_nasheed_0016.txt",
+      "size_kb": 2186
+    },
+    {
+      "id": "ar_nasheed_0015",
+      "title": "3 فانوس رمضان",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0015.mp3",
+      "text": "ar_nasheed/ar_nasheed_0015.txt",
+      "size_kb": 2432
+    },
+    {
+      "id": "ar_nasheed_0017",
+      "title": "5 فطوم",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0017.mp3",
+      "text": "ar_nasheed/ar_nasheed_0017.txt",
+      "size_kb": 1415
+    },
+    {
+      "id": "ar_nasheed_0014",
+      "title": "2 بيئتنا",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0014.mp3",
+      "text": "ar_nasheed/ar_nasheed_0014.txt",
+      "size_kb": 2200
+    },
+    {
+      "id": "ar_nasheed_0019",
+      "title": "يا رسول سلام عليك",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0019.mp3",
+      "text": "ar_nasheed/ar_nasheed_0019.txt",
+      "size_kb": 6628
+    },
+    {
+      "id": "ar_nasheed_0020",
+      "title": "نورت الزمان",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0020.mp3",
+      "text": "ar_nasheed/ar_nasheed_0020.txt",
+      "size_kb": 8389
+    },
+    {
+      "id": "ar_nasheed_0023",
+      "title": "بسم الله بالغة الفرنسية",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0023.mp3",
+      "text": "ar_nasheed/ar_nasheed_0023.txt",
+      "size_kb": 5109
+    },
+    {
+      "id": "ar_nasheed_0022",
+      "title": "جينا المدينة",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0022.mp3",
+      "text": "ar_nasheed/ar_nasheed_0022.txt",
+      "size_kb": 3138
+    },
+    {
+      "id": "ar_nasheed_0021",
+      "title": "إن جبرتم كسر قلبي",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0021.mp3",
+      "text": "ar_nasheed/ar_nasheed_0021.txt",
+      "size_kb": 4407
+    },
+    {
+      "id": "ar_nasheed_0024",
+      "title": "اللهم صل على محمد",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0024.mp3",
+      "text": "ar_nasheed/ar_nasheed_0024.txt",
+      "size_kb": 4198
+    },
+    {
+      "id": "ar_nasheed_0018",
+      "title": "6 البسينات",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0018.mp3",
+      "text": "ar_nasheed/ar_nasheed_0018.txt",
+      "size_kb": 2850
+    },
+    {
+      "id": "ar_nasheed_0048",
+      "title": "يا مكة",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0048.mp3",
+      "text": "ar_nasheed/ar_nasheed_0048.txt",
+      "size_kb": 5712
+    },
+    {
+      "id": "ar_nasheed_0049",
+      "title": "سبيستون يا طيبة - المدينة المنورة - Spacetoon (128k)",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0049.mp3",
+      "text": "ar_nasheed/ar_nasheed_0049.txt",
+      "size_kb": 4173
+    },
+    {
+      "id": "ar_nasheed_0052",
+      "title": "يا رسول الله شفاعة",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0052.mp3",
+      "text": "ar_nasheed/ar_nasheed_0052.txt",
+      "size_kb": 6406
+    },
+    {
+      "id": "ar_nasheed_0050",
+      "title": "videoplayback_3",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0050.mp3",
+      "text": "ar_nasheed/ar_nasheed_0050.txt",
+      "size_kb": 8571
+    },
+    {
+      "id": "ar_nasheed_0051",
+      "title": "عين العيون",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0051.mp3",
+      "text": "ar_nasheed/ar_nasheed_0051.txt",
+      "size_kb": 5998
+    },
+    {
+      "id": "ar_nasheed_0057",
+      "title": "وا رسول الله",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0057.mp3",
+      "text": "ar_nasheed/ar_nasheed_0057.txt",
+      "size_kb": 3946
+    },
+    {
+      "id": "ar_nasheed_0054",
+      "title": "videoplayback",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0054.mp3",
+      "text": "ar_nasheed/ar_nasheed_0054.txt",
+      "size_kb": 4105
+    },
+    {
+      "id": "ar_nasheed_0056",
+      "title": "ان تدخلني ربي الجنةا",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0056.mp3",
+      "text": "ar_nasheed/ar_nasheed_0056.txt",
+      "size_kb": 4624
+    },
+    {
+      "id": "ar_nasheed_0055",
+      "title": "vidssave.com يحيى حوى وعبد السلام حوى _ حياتي كلها لله _ Yahya Hawwa and Abdussalam Hawwa LOW",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0055.mp3",
+      "text": "ar_nasheed/ar_nasheed_0055.txt",
+      "size_kb": 4650
+    },
+    {
+      "id": "ar_nasheed_0058",
+      "title": "وديلي سلامي يا رايح للحرم",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0058.mp3",
+      "text": "ar_nasheed/ar_nasheed_0058.txt",
+      "size_kb": 3953
+    },
+    {
+      "id": "ar_nasheed_0060",
+      "title": "Mawlaya (Arabic) ماهر زين - مولاي -",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0060.mp3",
+      "text": "ar_nasheed/ar_nasheed_0060.txt",
+      "size_kb": 4611
+    },
+    {
+      "id": "ar_nasheed_0053",
+      "title": "زينوا الحرم",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0053.mp3",
+      "text": "ar_nasheed/ar_nasheed_0053.txt",
+      "size_kb": 5598
+    },
+    {
+      "id": "ar_nasheed_0061",
+      "title": "هيا إلى الإيمان",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0061.mp3",
+      "text": "ar_nasheed/ar_nasheed_0061.txt",
+      "size_kb": 8749
+    },
+    {
+      "id": "ar_nasheed_0059",
+      "title": "زورنا الرسول",
+      "genre": "ar_nasheed",
+      "audio": "ar_nasheed/ar_nasheed_0059.mp3",
+      "text": "ar_nasheed/ar_nasheed_0059.txt",
+      "size_kb": 3377
+    }
+  ]
+}
