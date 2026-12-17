@@ -5,6 +5,11 @@
       "id": "ar_nasheed",
       "title": "أناشيد أطفال",
       "count": 38
+    },
+    {
+      "id": "ar_songs",
+      "title": "أغاني أطفال",
+      "count": 22
     }
   ],
   "tracks": [
@@ -311,6 +316,182 @@
       "audio": "ar_nasheed/ar_nasheed_0059.mp3",
       "text": "ar_nasheed/ar_nasheed_0059.txt",
       "size_kb": 3377
+    },
+    {
+      "id": "ar_songs_0070",
+      "title": "غاني اطفال-اغاني-سبيستون-2019-08.أغنية محقق كونان",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0070.mp3",
+      "text": "ar_songs/ar_songs_0070.txt",
+      "size_kb": 98
+    },
+    {
+      "id": "ar_songs_0063",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-05.أغنية  بن تن ben 10",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0063.mp3",
+      "text": "ar_songs/ar_songs_0063.txt",
+      "size_kb": 886
+    },
+    {
+      "id": "ar_songs_0065",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-أمي كم أهواها - ريمي - سبيس تون",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0065.mp3",
+      "text": "ar_songs/ar_songs_0065.txt",
+      "size_kb": 2619
+    },
+    {
+      "id": "ar_songs_0066",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-اغنية بداية أنا وأخي - سبيس تون",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0066.mp3",
+      "text": "ar_songs/ar_songs_0066.txt",
+      "size_kb": 1507
+    },
+    {
+      "id": "ar_songs_0068",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-اغنية بداية في في - سبيس تون",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0068.mp3",
+      "text": "ar_songs/ar_songs_0068.txt",
+      "size_kb": 1076
+    },
+    {
+      "id": "ar_songs_0064",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-07.هزيم الرعد - اغنية المقدمة",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0064.mp3",
+      "text": "ar_songs/ar_songs_0064.txt",
+      "size_kb": 2232
+    },
+    {
+      "id": "ar_songs_0071",
+      "title": "غاني اطفال-اغاني-سبيستون-2019-اغنية بداية أدغال الديجيتال - سبيس تون",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0071.mp3",
+      "text": "ar_songs/ar_songs_0071.txt",
+      "size_kb": 1558
+    },
+    {
+      "id": "ar_songs_0062",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-02.اغنية بداية كوكوتاما",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0062.mp3",
+      "text": "ar_songs/ar_songs_0062.txt",
+      "size_kb": 2381
+    },
+    {
+      "id": "ar_songs_0069",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-القناص شارة البداية سبيس تون قديمة",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0069.mp3",
+      "text": "ar_songs/ar_songs_0069.txt",
+      "size_kb": 1944
+    },
+    {
+      "id": "ar_songs_0073",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_اخر النهار",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0073.mp3",
+      "text": "ar_songs/ar_songs_0073.txt",
+      "size_kb": 9488
+    },
+    {
+      "id": "ar_songs_0067",
+      "title": "اغاني اطفال-اغاني-سبيستون-2019-اغنية بداية الحديقة السرية - سبيس تون",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0067.mp3",
+      "text": "ar_songs/ar_songs_0067.txt",
+      "size_kb": 1791
+    },
+    {
+      "id": "ar_songs_0074",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_صباح الفل",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0074.mp3",
+      "text": "ar_songs/ar_songs_0074.txt",
+      "size_kb": 2625
+    },
+    {
+      "id": "ar_songs_0077",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_نانسي عجرم - سوبر نانسى - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0077.mp3",
+      "text": "ar_songs/ar_songs_0077.txt",
+      "size_kb": 7437
+    },
+    {
+      "id": "ar_songs_0075",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_نانسي عجرم - سطوحى - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0075.mp3",
+      "text": "ar_songs/ar_songs_0075.txt",
+      "size_kb": 9023
+    },
+    {
+      "id": "ar_songs_0078",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_نانسي عجرم - شاطر شاطر - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0078.mp3",
+      "text": "ar_songs/ar_songs_0078.txt",
+      "size_kb": 7352
+    },
+    {
+      "id": "ar_songs_0076",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_نانسي عجرم - سنة حلوة - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0076.mp3",
+      "text": "ar_songs/ar_songs_0076.txt",
+      "size_kb": 9412
+    },
+    {
+      "id": "ar_songs_0082",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_هيفاء وهبي - هيك الماما - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0082.mp3",
+      "text": "ar_songs/ar_songs_0082.txt",
+      "size_kb": 7482
+    },
+    {
+      "id": "ar_songs_0079",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_نانسي عجرم - شخبط شخابيط - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0079.mp3",
+      "text": "ar_songs/ar_songs_0079.txt",
+      "size_kb": 8390
+    },
+    {
+      "id": "ar_songs_0080",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_نانسي عجرم - عصفور النونو - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0080.mp3",
+      "text": "ar_songs/ar_songs_0080.txt",
+      "size_kb": 8819
+    },
+    {
+      "id": "ar_songs_0072",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_أدب الكلام",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0072.mp3",
+      "text": "ar_songs/ar_songs_0072.txt",
+      "size_kb": 10167
+    },
+    {
+      "id": "ar_songs_0081",
+      "title": "اغاني اطفال_اجمل-اغاني-الاطفال_هيفاء وهبي - لما الشمس - MP3",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0081.mp3",
+      "text": "ar_songs/ar_songs_0081.txt",
+      "size_kb": 6370
+    },
+    {
+      "id": "ar_songs_0083",
+      "title": "mama zamanha jayea",
+      "genre": "ar_songs",
+      "audio": "ar_songs/ar_songs_0083.mp3",
+      "text": "ar_songs/ar_songs_0083.txt",
+      "size_kb": 223
     }
   ]
 }
